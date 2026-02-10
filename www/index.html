@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Will you be my valentine?</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#ff6b81">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Giannah</h1>
+    <p class="question">Will you be my valentine?</p>
+
+    <div class="buttons">
+      <button id="yesBtn" class="btn yes">YES</button>
+      <button id="noBtn" class="btn no">NO</button>
+    </div>
+
+    <div id="noComment" class="comment" aria-live="polite"></div>
+  </div>
+
+  <div id="overlay" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="overlay-content">
+      <h2>I love you sooo much</h2>
+      <p>Being together for the past two months have been the greatest 2 months I've lived in.</p>
+      <button id="closeBtn" class="btn yes">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

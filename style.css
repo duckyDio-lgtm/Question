@@ -1,0 +1,56 @@
+:root{
+  --bg1:#ffdde1;
+  --bg2:#fce4ec;
+  --accent:#ff6b81;
+  --accent-dark:#e43f62;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+  background: radial-gradient(ellipse at 10% 10%, rgba(255,239,243,0.9), transparent 10%), linear-gradient(135deg,var(--bg1),var(--bg2));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+.container{
+  position:relative;
+  width:100%;
+  max-width:720px;
+  text-align:center;
+  background:rgba(255,255,255,0.6);
+  padding:36px 24px 56px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+h1{margin:0;font-size:36px;color:var(--accent-dark)}
+.question{margin:8px 0 20px;font-size:20px;color:#333}
+.buttons{position:relative;height:110px}
+.btn{
+  cursor:pointer;
+  border:0;
+  padding:14px 28px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:18px;
+  transition:transform .18s ease, box-shadow .18s ease, left .25s ease, top .25s ease;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+.yes{background:linear-gradient(180deg,var(--accent),var(--accent-dark));color:white}
+.no{background:transparent;color:var(--accent-dark);border:2px solid rgba(228,63,98,0.12)}
+.comment{margin-top:12px;color:#b83b57;font-style:italic;min-height:22px}
+
+.overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.45);}
+.overlay.hidden{display:none}
+.overlay-content{background:white;padding:28px;border-radius:14px;max-width:520px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,0.25)}
+.overlay-content h2{color:var(--accent-dark);margin-top:0}
+
+/* small heart decorations */
+.container::after{content:"\2764";position:absolute;right:18px;bottom:10px;font-size:32px;opacity:.15}
+
+@media (max-width:420px){
+  .buttons{height:150px}
+  .btn{width:48%;padding:12px 6px;font-size:16px}
+}
